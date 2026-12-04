@@ -2,7 +2,7 @@ name: Update Profile
 
 on:
   schedule:
-    - cron: "0 8 * * *" # Daily at 08:00 UTC (10:00 CEST Madrid)
+    - cron: "0 8 * * *" # Daily at 08:00 UTC (09:00 in Madrid in winter, 10:00 in summer)
 
   workflow_dispatch:
 
