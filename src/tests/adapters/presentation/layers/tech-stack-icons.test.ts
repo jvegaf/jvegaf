@@ -30,6 +30,42 @@ describe("Tech Stack Icons", () => {
     });
   });
 
+  describe("jvegaf stack brands", () => {
+    const stackBrands = [
+      "rust",
+      "java",
+      "gnubash",
+      "fastapi",
+      "amazonwebservices",
+      "linux",
+      "git",
+      "github",
+    ];
+
+    it.each(stackBrands)("should expose a real icon for %s", (brand) => {
+      const icon = getTechIcon(brand);
+
+      expect(icon).not.toBeNull();
+      expect(icon!.path.length).toBeGreaterThan(0);
+      expect(icon!.path).toContain("M");
+      expect(icon!.color).toMatch(/^#[0-9A-Fa-f]{6}$/);
+    });
+
+    it("should resolve the panel labels Bash and AWS to their brand icons", () => {
+      expect(getTechIcon("Bash")).toEqual(getTechIcon("gnubash"));
+      expect(getTechIcon("AWS")).toEqual(getTechIcon("amazonwebservices"));
+    });
+
+    it.each([
+      ["Rust", "#FFFFFF"],
+      ["Java", "#5382A1"],
+      ["GitHub", "#FFFFFF"],
+      ["AWS", "#FF9900"],
+    ])("should render %s with its legible dark-theme colour %s", (label, hex) => {
+      expect(getTechIcon(label)?.color).toBe(hex);
+    });
+  });
+
   describe("TECH_ICONS registry", () => {
     it("should have non-empty SVG path strings", () => {
       Object.values(TECH_ICONS).forEach((icon) => {
@@ -47,8 +83,9 @@ describe("Tech Stack Icons", () => {
 
     it("should have total path data within SVG budget", () => {
       const totalBytes = Object.values(TECH_ICONS).reduce((sum, icon) => sum + icon.path.length, 0);
-      // Total path data should stay under 25KB to leave room in 80KB SVG budget
-      expect(totalBytes).toBeLessThan(25000);
+      // Registry-wide path data stays under 45KB; only one panel's icons are rendered,
+      // which keeps the generated SVG well below the 80KB output budget.
+      expect(totalBytes).toBeLessThan(45000);
     });
   });
 });

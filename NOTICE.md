@@ -17,3 +17,9 @@ Only these files are specific to this repository:
 
 Copyright (c) 2024 aytordev. This repository does not relicense the vendored
 code; see `LICENSE-aytordev` for the full license text.
+
+## Third-party icon data
+
+The SVG path data in `src/adapters/presentation/layers/tech-stack-icons.ts`
+comes from [Simple Icons](https://simpleicons.org) and is used under
+CC0 1.0 Universal.
