@@ -24,6 +24,7 @@ Branch: `feat/terminal-profile` (based on `main`; push, PR and merge are the use
 - **T6** — Fix the render defects found in the first PNG review: grey placeholder dots, `Terminal: unknown`, ~150 px of dead canvas. Specs: S3, S7. Folded into T2/T7.
 - **T7** — Extend the vendored icon registry with the eight brands jvegaf uses, resolve the `Bash`/`AWS` labels by alias, and give the four brand marks that are invisible on the dark theme their legible variant. Specs: S3, S7. Commit `2c1557c`.
 - **T8** — Settle the neofetch system block from evidence: single terminal value, shell from jvegaf's Nix configuration. Specs: S3. Commit: config slice.
+- **T9** — Apply the independent verifier's findings: make `NOTICE.md` state the real local deltas, fix the DST-only cron comment, and pin the committed artifacts with regression probes. Specs: S3, S4, S6, S7. Commit `eb3b860`.
 
 ## Log
 
@@ -37,3 +38,6 @@ Branch: `feat/terminal-profile` (based on `main`; push, PR and merge are the use
 - **L8** — Evidence: the shell is `zsh`, not `bash` — `users.defaultUserShell = pkgs.zsh` in nixconf, `programs.bash.enable = false` in nix-config, zsh modules in nixos-config/nixdots/nixconfig. The terminal is stated as `ghostty` by decision, but the evidence is not exclusive: kitty is enabled in nearly every current config and is the only emulator module in the most recently updated Nix repo.
 - **L9** — Known drift: `featured_repos.source: "pinned"` renders jvegaf's actual GitHub pins (LagunaLink-be, LagunaLink-fe, mixduino), not the projects named in S3; those appear in the journey and the tech stack. Changing the pins on GitHub is the only way to change that panel.
 - **L10** — Not verified: emoji glyphs render as tofu in this machine's `rsvg-convert` output (pre-existing font gap, present before any change); GitHub's renderer is the real target. `dimensions.height: 850` leaves ~27 px of slack, so one extra content line would be clipped by the viewport.
+- **L11** — Independent verification (`gentle-ai-verify`) returned PASS on S1-S7, with the local delta set exactly as intended (three `src/` files plus the `package.json` name and `.gitignore`) and no committed secrets. Its findings became T9 and commit `eb3b860`; the probes pin the committed yml, README and SVG so the cron cannot break them silently.
+- **L12** — Native review (`review-3bf95812d8e92d51`, tier high, lens `review-risk` only because the provider rejected the three-lens set as `lenses-invalid`): approved on the last admitted event and acknowledged, authority burned. The vendoring commit `5c37663` was deliberately outside that candidate so the review covered the authored diff (1229 lines).
+- **L13** — Not fixed, left to the owner: the vendored tmux bar prints hardcoded `CPU 12%` / `RAM 17GB/96 GB` (upstream behaviour, identical in the reference render), and the SVG embeds the wall clock, so the daily cron will normally commit every day. Both are reference behaviour, not regressions.

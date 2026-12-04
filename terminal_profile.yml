@@ -4,12 +4,12 @@ profile_mode: "story-driven"
 owner:
   username: "jvegaf"
   name: "Jose Vega"
-  title: "Rust · Python · CNC · Local AI"
+  title: "Rust · Java · Python · CNC · Local AI"
   location: "Madrid"
   timezone: "Europe/Madrid"
 
 system:
-  os: "Linux"
+  os: "NixOS"
   shell: "zsh"
   editor: "neovim"
   terminal: "ghostty"
@@ -60,7 +60,7 @@ tech_stack:
 
 featured_repos:
   source: "pinned"
-  limit: 3
+  limit: 5
 
 contact:
   cta: "Let's connect! 💬"
@@ -76,7 +76,7 @@ effects:
 
 github:
   max_repos: 10
-  include_private: false
+  include_private: true
 
 animation:
   enabled: true

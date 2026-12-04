@@ -67,7 +67,7 @@ export const renderTmuxBar = (
   ];
 
   // Build right segments immutably
-  const ramText = "RAM 17GB/96 GB";
+  const ramText = "RAM 17GB/64 GB";
   const ramWidth = ramText.length * CHAR_WIDTH + PADDING;
 
   const cpuText = `CPU ${session.stats.cpuLoad}%`;
