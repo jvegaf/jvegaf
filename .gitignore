@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit tokens)
+.env
+.env.*
+!.env.example
+
+# Build and test output
+dist/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Generated temp files
+*.tmp
+*.temp
+share-card.svg
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
