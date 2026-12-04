@@ -2,7 +2,7 @@
 
 Replace the hand-written markdown profile README with the aytordev terminal-profile generator, configured with jvegaf's own data.
 Reference clone (read-only source of truth): `~/Code/github-readme/aytordev`.
-Branch: `feat/terminal-profile`.
+Branch: `feat/terminal-profile` (based on `main`; push, PR and merge are the user's decisions).
 
 ## Specs
 
@@ -16,11 +16,14 @@ Branch: `feat/terminal-profile`.
 
 ## Tasks
 
-- **T1** — Vendor the generator app at the repo root (`src/`, `package.json`, `pnpm-lock.yaml`, `tsconfig.json`, `vitest.config.ts`, `biome.json`, `.gitignore`) and get `pnpm install && pnpm test && pnpm lint` green. Specs: S1, S2, S7.
-- **T2** — Author `terminal_profile.yml` with jvegaf's data. Specs: S3.
-- **T3** — Run `pnpm build` and commit the generated `profile.svg`. Specs: S3, S7.
-- **T4** — Add `.github/workflows/update-profile.yml`. Specs: S5.
-- **T5** — Replace `README.md` with the one-liner and add the attribution/license notice. Specs: S4, S6.
+- **T1** — Vendor the generator app at the repo root (`src/`, `package.json`, `pnpm-lock.yaml`, `tsconfig.json`, `vitest.config.ts`, `biome.json`, `.gitignore`) and get `pnpm install && pnpm test && pnpm lint` green. Specs: S1, S2, S7. Commit `5c37663`.
+- **T2** — Author `terminal_profile.yml` with jvegaf's data. Specs: S3. Commit: config slice.
+- **T3** — Run `pnpm build` and commit the generated `profile.svg`. Specs: S3, S7. Commit: config slice.
+- **T4** — Add `.github/workflows/update-profile.yml`. Specs: S5. Commit: config slice.
+- **T5** — Replace `README.md` with the one-liner and add the attribution/license notice. Specs: S4, S6. Commit `5c37663` (attribution) + config slice (README).
+- **T6** — Fix the render defects found in the first PNG review: grey placeholder dots, `Terminal: unknown`, ~150 px of dead canvas. Specs: S3, S7. Folded into T2/T7.
+- **T7** — Extend the vendored icon registry with the eight brands jvegaf uses, resolve the `Bash`/`AWS` labels by alias, and give the four brand marks that are invisible on the dark theme their legible variant. Specs: S3, S7. Commit `2c1557c`.
+- **T8** — Settle the neofetch system block from evidence: single terminal value, shell from jvegaf's Nix configuration. Specs: S3. Commit: config slice.
 
 ## Log
 
@@ -28,3 +31,9 @@ Branch: `feat/terminal-profile`.
 - **L2** — Scope decision by the user: full port of the generator including the auto-update workflow (option 1 of 3).
 - **L3** — Evidence: aytordev `README.md` is 89 bytes and only embeds `profile.svg`; the visual result comes from `src/` (137 files, ~10.2k TS lines) driven by `terminal_profile.yml` (schema v2, `profile_mode: story-driven`).
 - **L4** — Evidence: `jvegaf/jvegaf` is the profile repo (`main`, plus an `output` branch used by the snake workflow); working tree was clean and `README.md` is the only prose artifact.
+- **L5** — Slice boundary: the vendoring commit is ~10.4k authored lines of untouched upstream code, far past the ~400-line review slice. It is one commit on purpose (a mechanical copy cannot be sliced meaningfully); the delivery shape (single PR vs. chained) is the user's call. Only the `name` field, one lint regex and `.gitignore` differ from upstream.
+- **L6** — Decision: `src/index.ts` reads `process.env.GITHUB_TOKEN` and silently falls back to a mock adapter that renders "Mock User". CI therefore always exports it; `README.md` still only embeds `profile.svg`, and the requirement is documented by name only in the workflow comment.
+- **L7** — Decision (parent): brand icons keep the official Simple Icons path data and hex, but `rust #000000`, `java #000000` and `github #181717` are invisible on the Kanagawa background `#1F1F28`, and AWS ships `#232F3E` (its surface colour). `DARK_THEME_COLOR_OVERRIDES` supplies each brand's own legible variant (`#FFFFFF`, `#5382A1`, `#FFFFFF`, and AWS's primary `#FF9900`) and a test pins those four rendered colours so an upstream bump cannot silently re-darken them. No global luminance rule: the vendored `express` entry is `#000000` upstream and out of scope.
+- **L8** — Evidence: the shell is `zsh`, not `bash` — `users.defaultUserShell = pkgs.zsh` in nixconf, `programs.bash.enable = false` in nix-config, zsh modules in nixos-config/nixdots/nixconfig. The terminal is stated as `ghostty` by decision, but the evidence is not exclusive: kitty is enabled in nearly every current config and is the only emulator module in the most recently updated Nix repo.
+- **L9** — Known drift: `featured_repos.source: "pinned"` renders jvegaf's actual GitHub pins (LagunaLink-be, LagunaLink-fe, mixduino), not the projects named in S3; those appear in the journey and the tech stack. Changing the pins on GitHub is the only way to change that panel.
+- **L10** — Not verified: emoji glyphs render as tofu in this machine's `rsvg-convert` output (pre-existing font gap, present before any change); GitHub's renderer is the real target. `dimensions.height: 850` leaves ~27 px of slack, so one extra content line would be clipped by the viewport.

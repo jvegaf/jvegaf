@@ -1,0 +1,84 @@
+version: 2
+profile_mode: "story-driven"
+
+owner:
+  username: "jvegaf"
+  name: "Jose Vega"
+  title: "Rust · Python · CNC · Local AI"
+  location: "Madrid"
+  timezone: "Europe/Madrid"
+
+system:
+  os: "Linux"
+  shell: "zsh"
+  editor: "neovim"
+  terminal: "ghostty"
+  theme: "Kanagawa 🌊"
+
+journey:
+  - year: 2011
+    icon: "🌱"
+    title: "Hello, GitHub"
+  - year: 2022
+    icon: "🎵"
+    title: "harmony: music tooling"
+  - year: 2026
+    icon: "🦀"
+    title: "CAMcraft: open-source CAM in Rust"
+    tags: ["Rust", "CNC", "FlatCAM"]
+  - year: 2026
+    icon: "🎬"
+    title: "dubme: EN → ES video dubbing"
+    tags: ["Whisper", "XTTS", "Demucs"]
+  - year: 2026
+    icon: "🧠"
+    title: "Local AI on a headless laptop"
+    tags: ["LLM", "TTS"]
+  - year: 2026
+    icon: "💿"
+    title: "crate: DJ library manager"
+  - year: 2026
+    icon: "📄"
+    title: "Moji: Markdown files like PDFs"
+
+theme: "kanagawa-wave"
+
+dimensions:
+  width: 800
+  height: 850
+
+tech_stack:
+  categories:
+    - name: "Languages"
+      items: ["Rust", "Java", "Bash"]
+    - name: "Backend"
+      items: ["FastAPI", "Node.js"]
+    - name: "Infra"
+      items: ["AWS", "Linux"]
+    - name: "Tools"
+      items: ["Git", "GitHub"]
+
+featured_repos:
+  source: "pinned"
+  limit: 3
+
+contact:
+  cta: "Let's connect! 💬"
+  items:
+    - label: "github"
+      value: "@jvegaf"
+      icon: "github"
+
+effects:
+  cursor_blink: true
+  gradient_bars: true
+  subtle_glow: true
+
+github:
+  max_repos: 10
+  include_private: false
+
+animation:
+  enabled: true
+  speed: 1.0
+  initialDelay: 0.5
