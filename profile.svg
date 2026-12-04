@@ -257,7 +257,7 @@
 
     <rect x="672" y="0" width="128" height="24" fill="#6a9589" />
     <text x="736" y="13" fill="#363646" font-family="monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" font-weight="bold">
-      RAM 17GB/96 GB
+      RAM 17GB/64 GB
     </text>
   
     </g>
@@ -284,7 +284,7 @@
     
 @keyframes scroll-0 {
   from { transform: translateY(0); }
-  to { transform: translateY(-7px); }
+  to { transform: translateY(-79px); }
 }</style>
   </defs>
 
@@ -294,11 +294,11 @@
     <text x="10" y="20" fill="#658594" font-family="monospace" font-size="14" font-weight="bold">~/github/profile</text>
 <text x="156" y="20" fill="#727169" font-family="monospace" font-size="14" font-weight="bold">→</text>
 <text x="176" y="20" fill="#957FB8" font-family="monospace" font-size="14">git:main </text>
-    <text x="780" y="20" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">00:20</text>
+    <text x="780" y="20" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">23:47</text>
 <text x="727.5" y="20" fill="#658594" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">nix</text>
 <text x="692" y="20" fill="#DCD7BA" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">❄️</text>
 <text x="665" y="20" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">*</text>
-<text x="646.5" y="20" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v26.14.0</text>
+<text x="646.5" y="20" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v24.22.3</text>
 <text x="568.5" y="20" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">node</text>
 <text x="524.5" y="20" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">⬢</text>
   </g>
@@ -377,20 +377,20 @@
   </rect>
 <g class="output-0" transform="translate(10, 0)"><g id="neofetch" transform="translate(0, 53)"><g class="neofetch__logo"><svg x="0" y="0" width="130" height="130" viewBox="0 0 501.56 501.56"><g transform="translate(-156.41, 933.31)"><g transform="matrix(0.99994,0,0,0.99994,-0.063,33.188)"><g fill="#7FB4CA"><path d="m 309.549,-710.388 122.197,211.675 -56.157,0.527 -32.624,-56.869 -32.856,56.565 -27.902,-0.011 -14.291,-24.69 46.81,-80.49 -33.229,-57.826 z" /><path d="m 309.549,-710.388 122.197,211.675 -56.157,0.527 -32.624,-56.869 -32.856,56.565 -27.902,-0.011 -14.291,-24.69 46.81,-80.49 -33.229,-57.826 z" transform="rotate(60, 407.112, -715.787)" /><path d="m 309.549,-710.388 122.197,211.675 -56.157,0.527 -32.624,-56.869 -32.856,56.565 -27.902,-0.011 -14.291,-24.69 46.81,-80.49 -33.229,-57.826 z" transform="rotate(-60, 407.312, -715.7)" /></g><g fill="#6a9589"><path d="m 309.549,-710.388 122.197,211.675 -56.157,0.527 -32.624,-56.869 -32.856,56.565 -27.902,-0.011 -14.291,-24.69 46.81,-80.49 -33.229,-57.826 z" transform="rotate(180, 407.419, -715.757)" /><path d="m 309.549,-710.388 122.197,211.675 -56.157,0.527 -32.624,-56.869 -32.856,56.565 -27.902,-0.011 -14.291,-24.69 46.81,-80.49 -33.229,-57.826 z" transform="rotate(120, 407.339, -716.084)" /><path d="m 309.549,-710.388 122.197,211.675 -56.157,0.527 -32.624,-56.869 -32.856,56.565 -27.902,-0.011 -14.291,-24.69 46.81,-80.49 -33.229,-57.826 z" transform="rotate(-120, 407.288, -715.87)" /></g></g></g></svg></g><g class="neofetch__info" transform="translate(0, 15)"><text x="150" y="0" fill="#7FB4CA" font-family="monospace" font-size="14" font-weight="bold">@jvegaf</text>
 <text x="150" y="18" fill="#727169" font-family="monospace" font-size="12">───────────────────</text>
-<text x="150" y="36" fill="#C8C093" font-family="monospace" font-size="12">Rust · Python · CNC · Local AI · 📍 Madrid</text>
-<text x="150" y="54" font-family="monospace" font-size="12"><tspan fill="#7FB4CA" font-weight="bold">OS</tspan><tspan fill="#DCD7BA">: Linux</tspan><tspan fill="#727169"> · </tspan><tspan fill="#7FB4CA" font-weight="bold">Shell</tspan><tspan fill="#DCD7BA">: zsh</tspan></text>
+<text x="150" y="36" fill="#C8C093" font-family="monospace" font-size="12">Rust · Java · Python · CNC · Local AI · 📍 Madrid</text>
+<text x="150" y="54" font-family="monospace" font-size="12"><tspan fill="#7FB4CA" font-weight="bold">OS</tspan><tspan fill="#DCD7BA">: NixOS</tspan><tspan fill="#727169"> · </tspan><tspan fill="#7FB4CA" font-weight="bold">Shell</tspan><tspan fill="#DCD7BA">: zsh</tspan></text>
 <text x="150" y="72" font-family="monospace" font-size="12"><tspan fill="#7FB4CA" font-weight="bold">Editor</tspan><tspan fill="#DCD7BA">: neovim</tspan><tspan fill="#727169"> · </tspan><tspan fill="#7FB4CA" font-weight="bold">Terminal</tspan><tspan fill="#DCD7BA">: ghostty</tspan></text>
 <text x="150" y="90" font-family="monospace" font-size="12"><tspan fill="#7FB4CA" font-weight="bold">Theme</tspan><tspan fill="#DCD7BA">: Kanagawa 🌊</tspan></text>
-<text x="150" y="108" font-family="monospace" font-size="12"><tspan fill="#E6C384">📊 Commits 2992</tspan><tspan fill="#727169">  </tspan><tspan fill="#FFA066">🔥 Streak 0d</tspan><tspan fill="#727169">  </tspan><tspan fill="#98BB6C">📦 Repos 3</tspan></text></g></g></g>
+<text x="150" y="108" font-family="monospace" font-size="12"><tspan fill="#E6C384">📊 Commits 2992</tspan><tspan fill="#727169">  </tspan><tspan fill="#FFA066">🔥 Streak 1d</tspan><tspan fill="#727169">  </tspan><tspan fill="#98BB6C">📦 Repos 5</tspan></text></g></g></g>
 <g class="prompt-1">
     <text x="10" y="206" fill="#658594" font-family="monospace" font-size="14" font-weight="bold">~/github/profile</text>
 <text x="156" y="206" fill="#727169" font-family="monospace" font-size="14" font-weight="bold">→</text>
 <text x="176" y="206" fill="#957FB8" font-family="monospace" font-size="14">git:main </text>
-    <text x="780" y="206" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">00:20</text>
+    <text x="780" y="206" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">23:47</text>
 <text x="727.5" y="206" fill="#658594" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">nix</text>
 <text x="692" y="206" fill="#DCD7BA" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">❄️</text>
 <text x="665" y="206" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">*</text>
-<text x="646.5" y="206" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v26.14.0</text>
+<text x="646.5" y="206" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v24.22.3</text>
 <text x="568.5" y="206" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">node</text>
 <text x="524.5" y="206" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">⬢</text>
   </g>
@@ -504,11 +504,11 @@
     <text x="10" y="422" fill="#658594" font-family="monospace" font-size="14" font-weight="bold">~/github/profile</text>
 <text x="156" y="422" fill="#727169" font-family="monospace" font-size="14" font-weight="bold">→</text>
 <text x="176" y="422" fill="#957FB8" font-family="monospace" font-size="14">git:main </text>
-    <text x="780" y="422" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">00:20</text>
+    <text x="780" y="422" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">23:47</text>
 <text x="727.5" y="422" fill="#658594" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">nix</text>
 <text x="692" y="422" fill="#DCD7BA" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">❄️</text>
 <text x="665" y="422" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">*</text>
-<text x="646.5" y="422" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v26.14.0</text>
+<text x="646.5" y="422" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v24.22.3</text>
 <text x="568.5" y="422" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">node</text>
 <text x="524.5" y="422" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">⬢</text>
   </g>
@@ -612,11 +612,11 @@
     <text x="10" y="578" fill="#658594" font-family="monospace" font-size="14" font-weight="bold">~/github/profile</text>
 <text x="156" y="578" fill="#727169" font-family="monospace" font-size="14" font-weight="bold">→</text>
 <text x="176" y="578" fill="#957FB8" font-family="monospace" font-size="14">git:main </text>
-    <text x="780" y="578" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">00:20</text>
+    <text x="780" y="578" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">23:47</text>
 <text x="727.5" y="578" fill="#658594" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">nix</text>
 <text x="692" y="578" fill="#DCD7BA" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">❄️</text>
 <text x="665" y="578" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">*</text>
-<text x="646.5" y="578" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v26.14.0</text>
+<text x="646.5" y="578" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v24.22.3</text>
 <text x="568.5" y="578" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">node</text>
 <text x="524.5" y="578" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">⬢</text>
   </g>
@@ -704,23 +704,31 @@
 <g transform="translate(0, 72)"><text x="0" y="0" fill="#E6C384" font-family="monospace" font-size="12">★ 3</text>
 <text x="60" y="0" fill="#7FB4CA" font-family="monospace" font-size="12" font-weight="bold">jvegaf/mixduino</text>
 <text x="60" y="16" fill="#C8C093" font-family="monospace" font-size="11">The open-source DIY MIDI Controller for DJs.</text>
-<circle cx="400" cy="-4" r="5" fill="#f1e05a"/><text x="410" y="0" fill="#f1e05a" font-family="monospace" font-size="10">JavaScript</text></g></g></g>
+<circle cx="400" cy="-4" r="5" fill="#f1e05a"/><text x="410" y="0" fill="#f1e05a" font-family="monospace" font-size="10">JavaScript</text></g>
+<g transform="translate(0, 108)"><text x="0" y="0" fill="#E6C384" font-family="monospace" font-size="12">★ 0</text>
+<text x="60" y="0" fill="#7FB4CA" font-family="monospace" font-size="12" font-weight="bold">jvegaf/museeks</text>
+<text x="60" y="16" fill="#C8C093" font-family="monospace" font-size="11">🎵 A simple, clean and cross-platform music player</text>
+<circle cx="400" cy="-4" r="5" fill="#3178c6"/><text x="410" y="0" fill="#3178c6" font-family="monospace" font-size="10">TypeScript</text></g>
+<g transform="translate(0, 144)"><text x="0" y="0" fill="#E6C384" font-family="monospace" font-size="12">★ 0</text>
+<text x="60" y="0" fill="#7FB4CA" font-family="monospace" font-size="12" font-weight="bold">jvegaf/dotfiles.old</text>
+
+<circle cx="400" cy="-4" r="5" fill="#3572A5"/><text x="410" y="0" fill="#3572A5" font-family="monospace" font-size="10">Python</text></g></g></g>
 <g class="prompt-4">
-    <text x="10" y="735" fill="#658594" font-family="monospace" font-size="14" font-weight="bold">~/github/profile</text>
-<text x="156" y="735" fill="#727169" font-family="monospace" font-size="14" font-weight="bold">→</text>
-<text x="176" y="735" fill="#957FB8" font-family="monospace" font-size="14">git:main </text>
-    <text x="780" y="735" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">00:20</text>
-<text x="727.5" y="735" fill="#658594" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">nix</text>
-<text x="692" y="735" fill="#DCD7BA" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">❄️</text>
-<text x="665" y="735" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">*</text>
-<text x="646.5" y="735" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v26.14.0</text>
-<text x="568.5" y="735" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">node</text>
-<text x="524.5" y="735" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">⬢</text>
+    <text x="10" y="807" fill="#658594" font-family="monospace" font-size="14" font-weight="bold">~/github/profile</text>
+<text x="156" y="807" fill="#727169" font-family="monospace" font-size="14" font-weight="bold">→</text>
+<text x="176" y="807" fill="#957FB8" font-family="monospace" font-size="14">git:main </text>
+    <text x="780" y="807" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">23:47</text>
+<text x="727.5" y="807" fill="#658594" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">nix</text>
+<text x="692" y="807" fill="#DCD7BA" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">❄️</text>
+<text x="665" y="807" fill="#727169" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">*</text>
+<text x="646.5" y="807" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="normal">v24.22.3</text>
+<text x="568.5" y="807" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">node</text>
+<text x="524.5" y="807" fill="#76946A" font-family="monospace" font-size="14" text-anchor="end" font-weight="bold">⬢</text>
   </g>
 
     <defs>
       <clipPath id="typing-clip-4">
-        <rect x="10" y="741" width="0" height="20">
+        <rect x="10" y="813" width="0" height="20">
           <animate
             attributeName="width"
             from="0"
@@ -737,7 +745,7 @@
     </defs>
 <text
     x="10"
-    y="755"
+    y="827"
     class="command-4 command-line terminal-text"
     fill="#DCD7BA"
     font-family="monospace"
@@ -748,7 +756,7 @@
   <rect
     id="cursor-4"
     x="10"
-    y="743"
+    y="815"
     width="2"
     height="16"
     fill="#98BB6C"
@@ -790,7 +798,7 @@
       fill="freeze"
     />
   </rect>
-<g class="output-4" transform="translate(10, 0)"><g id="contact" transform="translate(0, 779)">
+<g class="output-4" transform="translate(10, 0)"><g id="contact" transform="translate(0, 851)">
       <text x="0" y="0" class="contact__cta" fill="#E6C384" font-family="monospace" font-size="13" font-weight="bold">Let&#39;s connect! 💬</text>
       <svg x="0" y="14" width="12" height="12" viewBox="0 0 12 12"><path d="M6 .28a6 6 0 0 0-1.9 11.69c.3.06.4-.13.4-.28v-1.06c-1.64.36-1.98-.72-1.98-.72a1.56 1.56 0 0 0-.65-.86c-.53-.36.04-.36.04-.36a1.23 1.23 0 0 1 .9.6 1.25 1.25 0 0 0 1.7.49 1.24 1.24 0 0 1 .37-.78c-1.3-.15-2.67-.65-2.67-2.9A2.27 2.27 0 0 1 2.81 4.6a2.1 2.1 0 0 1 .06-1.55s.49-.16 1.62.6a5.6 5.6 0 0 1 2.95 0c1.13-.76 1.63-.6 1.63-.6a2.1 2.1 0 0 1 .05 1.55A2.27 2.27 0 0 1 9.8 6.2c0 2.26-1.38 2.75-2.68 2.9a1.4 1.4 0 0 1 .39 1.08v1.6c0 .15.1.34.4.28A6 6 0 0 0 6 .28" fill="#727169"/></svg>
         <text x="18" y="24" fill="#727169" font-size="12" font-family="monospace">github</text>
