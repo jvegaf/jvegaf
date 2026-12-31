@@ -21,7 +21,7 @@ journey:
     title: "Hello, GitHub"
   - year: 2022
     icon: "🎵"
-    title: "harmony: music tooling"
+    title: "Harmony: DJ library manager & tooling"
   - year: 2026
     icon: "🦀"
     title: "CAMcraft: open-source CAM in Rust"
@@ -50,7 +50,7 @@ dimensions:
 tech_stack:
   categories:
     - name: "Languages"
-      items: ["Rust", "Java", "Bash"]
+      items: ["Rust", "Java", "Bash", "Python", "Typescript"]
     - name: "Backend"
       items: ["FastAPI", "Node.js"]
     - name: "Infra"
@@ -60,7 +60,7 @@ tech_stack:
 
 featured_repos:
   source: "pinned"
-  limit: 5
+  limit: 3
 
 contact:
   cta: "Let's connect! 💬"
