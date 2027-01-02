@@ -60,7 +60,7 @@ tech_stack:
 
 featured_repos:
   source: "pinned"
-  limit: 6
+  limit: 5
 
 contact:
   cta: "Let's connect! 💬"
